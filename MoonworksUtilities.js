@@ -41,7 +41,6 @@ var actions = {
             } else {
                 var cheapestCost = Math.pow(1000000, 1000000);
                 var cheapest = 0;
-                console.log(cheapestCost);
                 for (var i in Game.UpgradesInStore)
                 {
                     var me=Game.UpgradesInStore[i];
@@ -242,6 +241,9 @@ Game.registerMod(modId,{
             };
 		});
 
+        setTimeout(function() {
+            Game.Notify('Loaded Moonwork\'s More Keybinds!', "Adds more keybinds for basic functions, check options for info.<br>Version: "+version, [1, 6]);
+        }, 1500);
         Game.UpdateMenu();
     },
     save:function(){
@@ -272,7 +274,6 @@ Game.registerMod(modId,{
                 actions[i].key = spl2[di++];
             };
             
-            Game.Notify('Loaded Moonwork\'s More Keybinds!', "Adds more keybinds for basic functions, check options for info.<br>Version: "+version, [1, 6]);
             Game.UpdateMenu();
         }, 1500);
     },
