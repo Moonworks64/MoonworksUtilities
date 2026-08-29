@@ -242,7 +242,7 @@ Game.registerMod(modId,{
 		});
 
         setTimeout(function() {
-            Game.Notify('Loaded Moonwork\'s More Keybinds!', "Adds more keybinds for basic functions, check options for info.<br>Version: "+version, [1, 6]);
+            Game.Notify('Loaded Moonwork\'s Utilities!', "Adds more keybinds for basic functions, check options for info.<br>Version: "+version, [1, 6]);
         }, 1500);
         Game.UpdateMenu();
     },
